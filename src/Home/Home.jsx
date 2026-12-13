@@ -44,7 +44,7 @@ const Home = () => {
                     <ListItemLink href="https://twitter.com/syedhamza100" target="_blank">
                         <Icon icon={faTwitter}/>
                     </ListItemLink>
-                    <ListItemLink href="https://github.com/sayeham" target="_blank">
+                    <ListItemLink href="https://github.com/Sayeham" target="_blank">
                         <Icon icon={faGithub}/>
                     </ListItemLink>
                     <ListItemLink href="https://www.facebook.com/syed.hamza.100" target="_blank">

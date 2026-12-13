@@ -42,32 +42,32 @@ const project = () => {
                         Tools={'Reactjs, PDFjs'}
                         Description={'React PDF Viewer is an open source library for react developers which helps to view PDF files from any source local storage OR an online.'}         
                         Demo={'https://sayeham.github.io/react-pdf-viewer-demo'}
-                        Project={'https://github.com/sayeham/react-pdf-viewer'}
+                        Project={'https://github.com/Sayeham/react-pdf-viewer'}
                     />
                     <Single
                         Title={'Developer Folio App:'}
                         Tools={'Reactjs, Material UI'}
                         Description={'Developer Folio is an app to showcase your work online specially for engineers, developers, and freelancers which have the features of profile creation, resume, contacts, projects display, and blogs.'}         
                         Demo={'https://sayeham.github.io/'}
-                        Project={'https://github.com/sayeham/developer-folio-app'}
+                        Project={'https://github.com/Sayeham/developer-folio-app'}
                     />
                     <Single
                         Title={'Vidly Application:'}
                         Tools={'Reactjs,Bootstrap'}
                         Description={'The vidly application renders the list of movies with pagination. The user can sort the movies with different genres and category and search.'}         
-                        Project={'https://github.com/sayeham/vidly'}
+                        Project={'https://github.com/Sayeham/vidly'}
                     />
                     <Single
                         Title={'Questionnaire Application:'}
                         Tools={'Angular 8, ngx-toaster ,asp.net 4.5 , SQL-SMS 2017'}
                         Description={'The application have the user authentication feature with the help of JWT authentication. Users can attempt, create and check the results.The rest APIs were designed in aspt.net which will later consume in Angular.'}         
-                        Project={'https://github.com/sayeham/quiz-app'}
+                        Project={'https://github.com/Sayeham/quiz-app'}
                     />
                     <Single
                         Title={'Smart Ballot System:'}
                         Tools={'Laravel, PHP7, MYSQLi, Kuberenetes'}
                         Description={'Project Smart Ballot System is an election system for large scale in which millions of users can active at a time and use their rights to cast the vote whom they want to cast through their CNIC and finger print validation. Scaling this type of application is not easy, we have used kubernetes technology to handle large amount of clients and scale our project by creating micro services.'}         
-                        Project={'https://github.com/sayeham/smartballotsystem'}
+                        Project={'https://github.com/Sayeham/smartballotsystem'}
                     />
                      <Single
                         Title={'Resturant Point of sales (Unicenta):'}
